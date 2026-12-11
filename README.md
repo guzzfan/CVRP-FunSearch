@@ -1,9 +1,15 @@
-# Automated Heuristic Design for CVRP via LLMs
+# Automated Heuristic Design for CVRP via Large Language Models
 
-This repository contains the code for a FunSearch-style evolutionary search that uses an LLM to automatically discover heuristics for the Capacitated Vehicle Routing Problem (CVRP).
+## Overview
+This repository contains the final project code for CS5491. We use a FunSearch-style evolutionary loop with Large Language Models (DeepSeek) to automatically discover priority heuristics for the Capacitated Vehicle Routing Problem (CVRP).
 
 ## Environment Setup
-
-```bash
-pip install -r requirements.txt
-export DEEPSEEK_API_KEY="your_api_key_here"
+1. Python 3.9+ required.
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+3. Set your LLM API key (required only for LLM search):
+   # Windows PowerShell
+    $env:DEEPSEEK_API_KEY="your_api_key_here"
+    # Linux/Mac
+    export DEEPSEEK_API_KEY="your_api_key_here"

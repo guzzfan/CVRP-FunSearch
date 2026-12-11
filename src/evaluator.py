@@ -41,7 +41,6 @@ def evaluate_code_on_instance(
     import math
     namespace = {}
     try:
-        # 传入 np, numpy 和 math 给生成的代码使用
         exec(code, {"np": np, "numpy": np, "math": math}, namespace)
         priority_fn: PriorityFn = namespace["priority"]
     except Exception as e:
